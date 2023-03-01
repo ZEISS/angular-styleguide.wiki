@@ -20,7 +20,7 @@ The following subjects are NOT goals of this styleguide:
 * This styleguide is not a Redux tutorial
 
 ## Contents
-[Project Structure](/Project Structure.md)
+[Project Structure](/Project-Structure)
 
 Linting & Formatting
 
