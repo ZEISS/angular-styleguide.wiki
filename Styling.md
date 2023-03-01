@@ -25,7 +25,7 @@ Consider preparing your project to incorporate different themes. In the example 
 Consider using SCSS variables for static values to benefit from build-time checks:
 
 **[colors.scss](https://github.com/ZEISS/angular-styleguide/blob/main/src/support/styling/colors.scss)**
-```CSS
+```SCSS
 $color-white: #ffffff;
 $color-black: #000000;
 $color-orange: #ffa500;
@@ -36,8 +36,9 @@ $color-dark-gray: #1f1f1f;
 If one of the variables is referenced somewhere and deleted here, SCSS will raise a build error.
 
 CSS custom properties instead allow for dynamic changes during the runtime. An example use case could be the theme switching functionality:
+
 **[dark-theme.scss](https://github.com/ZEISS/angular-styleguide/blob/main/src/support/styling/dark-theme.scss)**
-```CSS
+```SCSS
 @use 'colors';
  
 html,
@@ -67,7 +68,7 @@ body {
 **Mixins**
 
 By using mixins it is possible to reuse styles in your application.
-```CSS
+```SCSS
 @mixin button {
   padding: 15px 32px;
   font-size: 20px;
@@ -94,7 +95,7 @@ By using mixins it is possible to reuse styles in your application.
 **Nesting**
 
 Structure and scope your styles in a clear and hierarchical order by nesting selectors.
-```CSS
+```SCSS
 .product {
   border-style: solid;
   border-width: 2px;
