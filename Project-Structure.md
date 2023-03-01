@@ -23,7 +23,7 @@ This article shows how an Angular project can be structured.
 
 Subject-related domains are substructured into sub-domains, components, services and Redux-store elements. Additionally they encapsulate child elements and modules in a domain module. Within a domain, shared or cross-domain elements are kept in a shared folder within the domain and encapsulated in a separate module. This allows other domains to use shared elements via the separate shared module without having to load the remaining non-shared elements of the modules
 
-_
+___
 Reason:
 
 Since UIs are usually structured according to the needs of the user, a good relationship between UI and code can be established by analogous structuring of the code.
@@ -31,7 +31,7 @@ Since UIs are usually structured according to the needs of the user, a good rela
 Subject-related domains represent subject-related epics. This means that user stories are limited to the domain-specific parts of the code, making it easier to work in parallel on different branches and then merge and integrate.
 
 Agile teams are usually organized on a technical and interdisciplinary basis, not on a technical level. Accordingly, the parallel work of several teams in large projects is easier by thinking and structuring in "subject-related modules" aka domains.
-_
+___
 
 ## Subject-related, application wide elements (src/app/shared)
 
