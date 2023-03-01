@@ -1,1 +1,164 @@
-test
+This article shows how an Angular project can be structured.
+
+`
+  /src
+    /app
+        /domain1
+            /model
+            /shared
+        /domain2
+            /domain2.1
+        /domain3
+        /shared
+    /environments
+    /model
+        /business
+        /data
+    /support
+        /store
+        /testing
+`
+
+## Subject-related domains (src/app/domainX)
+
+Subject-related domains are substructured into sub-domains, components, services and Redux-store elements. Additionally they encapsulate child elements and modules in a domain module. Within a domain, shared or cross-domain elements are kept in a shared folder within the domain and encapsulated in a separate module. This allows other domains to use shared elements via the separate shared module without having to load the remaining non-shared elements of the modules
+
+_
+Reason:
+
+Since UIs are usually structured according to the needs of the user, a good relationship between UI and code can be established by analogous structuring of the code.
+
+Subject-related domains represent subject-related epics. This means that user stories are limited to the domain-specific parts of the code, making it easier to work in parallel on different branches and then merge and integrate.
+
+Agile teams are usually organized on a technical and interdisciplinary basis, not on a technical level. Accordingly, the parallel work of several teams in large projects is easier by thinking and structuring in "subject-related modules" aka domains.
+_
+
+## Subject-related, application wide elements (src/app/shared)
+
+Within the shared-folder on app-level there are technically independent components like controls, utils (pure functions, pipes, etc.) and services. These are encapsulated in a module and loaded directly via the app module.
+
+_
+Reason:
+
+Subject-related elements must be structured in a technically independent manner.
+_
+
+## Modell (src/model)
+
+In the model folder all data types and possible business logic are kept. Data types can be organized in packages.
+
+_
+Reason:
+
+Data types and their structure already represent a certain subject-related logic and are decoupled from the UI elements by a separate structure. In addition, they very often intersect several domains and are therefore difficult to assign to a domain.
+_
+
+## Support (src/support)
+
+In the support folder the root-store for the whole application is stored as well as testing files that are relevant for the whole application. In general, the support folder contains technical and infrastructural components and configuration.
+
+## Best Practices / Guidelines
+
+### Multiple data types per file
+
+It is allowed to put multiple data types in a single file if they are tightly connected to each other. In this case it is adviced that the ordering of types in a file is done in a way that supports reading and understanding the types and their interconnection.
+
+### Typeguards in same file as the type
+
+[Typeguards](https://www.typescriptlang.org/docs/handbook/2/narrowing.html) have to be put in the same file as the type itself.
+
+### Pure functions (functions without side effects)
+
+Pure functions that don't have side effects must be put in a separate file in the domain folder. It is allowed to have multiple files to separate independent sets of functions from each other.
+
+### Non-pure functions (functions with side effects)
+
+Functions that have side effects and/or use Angular's dependency injection mechanism must be put in Angular services.
+
+## Template
+
+`
+/src
+    /app   
+        /domain1
+            /components
+                /component1
+                    - component1.component.css
+                    - component1.component.html
+                    - component1.component.ts
+                    - component1.component.spec.ts
+                /component2
+            /services
+                /service1
+                    - service1.service.ts
+                    - service1.service.spec.ts
+                /service2
+            /store
+                - actions.ts
+                - reducers.ts
+                - selectors.ts
+                - epics.ts
+                /substore1
+                    - actions.ts
+                    - reducers.ts
+                    - selectors.ts
+                    - epics.ts
+                /substore2
+            /model
+                - domain-specific-logic1.ts
+            - module1.module.ts
+            - module1.routing-module.ts
+            /shared // <-- provided by the domain with subject-related reference
+                /components
+                /services
+                - domain1.shared.module.ts
+        /domain2
+        /domain3
+        /shared // <-- application wide without subject-related reference
+            /components
+                /component1
+                    - component1.component.css
+                    - component1.component.html                
+                    - component1.component.ts                      
+                    - component1.component.spec.ts
+                /component2
+                /component3
+                - shared-components.module.ts
+            /services
+                /service1
+                    - service1.service.ts
+                    - service1.service.spec.ts
+                /service2      
+        - app.component.css
+        - app.component.html
+        - app.component.ts
+        - app.component.spec.ts
+        - app.module.ts
+    /assets
+    /environments
+    /model
+        /business
+            - business-logic1.ts
+            - business-logic1.spec.ts
+        /data
+            /package1
+                /subpackage1
+                    - subdata-type1.ts
+                /subpackage2
+                - data-type1.ts
+                - data-type2.ts
+            /package2
+            /package3
+    /support
+        /store
+            - navigation.actions.ts
+            - root.actions.ts
+            - root.epics.ts
+            - root.reducer.ts
+            - store.module.ts
+        /testing
+            - observable.matchers.ts
+    - main.ts
+    - package.json
+    - ...
+`

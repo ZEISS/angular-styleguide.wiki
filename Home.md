@@ -1,3 +1,4 @@
+### Angular Styleguide
 There are different ways how an Angular application can be developed which is dependent on the individual conditions of the project and the developer team. 
 
 Still this styleguide is like a manual which shows how Angular applications can be implemented. The goal is to provide a guideline for ZDI Angular projects and give developers the know-how to implement Angular applications and to understand existing code.
