@@ -35,21 +35,17 @@ _Agile teams are usually organized on a technical and interdisciplinary basis, n
 
 Within the shared-folder on app-level there are technically independent components like controls, utils (pure functions, pipes, etc.) and services. These are encapsulated in a module and loaded directly via the app module.
 
-_
-Reason:
+_Reason:_
 
-Subject-related elements must be structured in a technically independent manner.
-_
+_Subject-related elements must be structured in a technically independent manner._
 
 ## Modell (src/model)
 
 In the model folder all data types and possible business logic are kept. Data types can be organized in packages.
 
-_
-Reason:
+_Reason:_
 
-Data types and their structure already represent a certain subject-related logic and are decoupled from the UI elements by a separate structure. In addition, they very often intersect several domains and are therefore difficult to assign to a domain.
-_
+_Data types and their structure already represent a certain subject-related logic and are decoupled from the UI elements by a separate structure. In addition, they very often intersect several domains and are therefore difficult to assign to a domain._
 
 ## Support (src/support)
 
