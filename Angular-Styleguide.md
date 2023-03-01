@@ -20,10 +20,17 @@ The following subjects are NOT goals of this styleguide:
 
 ## Contents
 Project Structure
+
 Linting & Formatting
+
 Styling
+
 NgRx
+
 Testing
+
 IDE Integration
+
 Example Application
+
 Security & Performance
