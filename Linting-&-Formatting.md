@@ -19,7 +19,8 @@ Common eslint rulesets typically also contain formatting rules such as line leng
         ...
         "prettier"
       ],
-   }
+    }
+  ]
 }
 ```
 
