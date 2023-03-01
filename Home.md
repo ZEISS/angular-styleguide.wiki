@@ -34,4 +34,4 @@ The following subjects are NOT goals of this styleguide:
 
 [[Example Application|Example Application]]
 
-[[Security & Performance|Security %26amp%3B Performance]]
+{{Querylink|Security |qs Performance|Security & Performance]]
