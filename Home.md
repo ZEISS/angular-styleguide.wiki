@@ -22,7 +22,7 @@ The following subjects are NOT goals of this styleguide:
 ## Contents
 [[Project Structure|Project Structure]]
 
-[[Linting & Formatting|Linting &amp; Formatting]]
+[[Linting & Formatting|Linting %26amp%3B Formatting]]
 
 [[Styling|Styling]]
 
@@ -34,4 +34,4 @@ The following subjects are NOT goals of this styleguide:
 
 [[Example Application|Example Application]]
 
-[[Security & Performance|Security &amp; Performance]]
+[[Security & Performance|Security %26amp%3B Performance]]
