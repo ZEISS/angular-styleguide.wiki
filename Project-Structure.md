@@ -2,19 +2,19 @@ This article shows how an Angular project can be structured.
 
 ```
 /src
-  /app
+   /app
       /domain1
-          /model
-          /shared
+         /model
+         /shared
       /domain2
-          /domain2.1
+         /domain2.1
       /domain3
       /shared
-  /environments
-  /model
+   /environments
+   /model
       /business
       /data
-  /support
+   /support
       /store
       /testing
 ```
