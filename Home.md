@@ -20,18 +20,18 @@ The following subjects are NOT goals of this styleguide:
 * This styleguide is not a Redux tutorial
 
 ## Contents
-[[Project Structure|Project Structure]]
+[[Project Structure]]
 
-[[Linting & Formatting|Linting %26amp%3B Formatting]]
+[[Linting & Formatting]]
 
-[[Styling|Styling]]
+[[Styling]]
 
-[[NgRx|NgRx]]
+[[NgRx]]
 
-[[Testing|Testing]]
+[[Testing]]
 
-[[IDE Integration|IDE Integration]]
+[[IDE Integration]]
 
-[[Example Application|Example Application]]
+[[Example Application]]
 
-[[Security & Performance|Security--Performance]]
+[[Security & Performance|Security-\&-Performance]]
