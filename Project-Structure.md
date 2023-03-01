@@ -1,23 +1,23 @@
 This article shows how an Angular project can be structured.
 
-...
-  /src
-    /app
-        /domain1
-            /model
-            /shared
-        /domain2
-            /domain2.1
-        /domain3
-        /shared
-    /environments
-    /model
-        /business
-        /data
-    /support
-        /store
-        /testing
-...
+```
+/src
+  /app
+      /domain1
+          /model
+          /shared
+      /domain2
+          /domain2.1
+      /domain3
+      /shared
+  /environments
+  /model
+      /business
+      /data
+  /support
+      /store
+      /testing
+```
 
 ## Subject-related domains (src/app/domainX)
 
@@ -77,7 +77,7 @@ Functions that have side effects and/or use Angular's dependency injection mecha
 
 ## Template
 
-...
+```
 /src
     /app   
         /domain1
@@ -161,4 +161,4 @@ Functions that have side effects and/or use Angular's dependency injection mecha
     - main.ts
     - package.json
     - ...
-...
+```
