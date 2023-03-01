@@ -22,16 +22,16 @@ The following subjects are NOT goals of this styleguide:
 ## Contents
 [[Project Structure|Project Structure]]
 
-Linting & Formatting
+[[Linting & Formatting|Linting & Formatting]]
 
-Styling
+[[Styling|Styling]]
 
-NgRx
+[[NgRx|NgRx]]
 
-Testing
+[[Testing|Testing]]
 
-IDE Integration
+[[IDE Integration|IDE Integration]]
 
-Example Application
+[[Example Application|Example Application]]
 
-Security & Performance
+[[Security & Performance|Security & Performance]]
