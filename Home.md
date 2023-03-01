@@ -34,4 +34,4 @@ The following subjects are NOT goals of this styleguide:
 
 [[Example Application]]
 
-[[Security & Performance|Security-\&-Performance]]
+[Security & Performance](https://github.com/ZEISS/angular-styleguide/wiki/Security-&-Performance)
