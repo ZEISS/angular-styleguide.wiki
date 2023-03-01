@@ -22,7 +22,7 @@ The following subjects are NOT goals of this styleguide:
 ## Contents
 [[Project Structure]]
 
-[[Linting & Formatting]]
+[Linting & Formatting](https://github.com/ZEISS/angular-styleguide/wiki/Linting-&-Formatting)
 
 [[Styling]]
 
