@@ -98,7 +98,7 @@ It's a Java based framework for layout and responsiveness testing providing an o
 Expectations can be formulated as properties (e.g. height / width) of a certain DOM element and its relations to other elements, e.g., positioning, spacing etc.
 
 **Example of a Galen specification (gspec)**
-´´´Java
+```Java
 @objects
   header        app-product-master header
     title       h1
@@ -123,11 +123,11 @@ Expectations can be formulated as properties (e.g. height / width) of a certain 
   header.subtitle:
     centered horizontally inside header
     below header.title
-´´´
+```
 Additionally, it is also possible to connect Galen with Browserstack to perform cross platform and cross browser tests. Related configurations can be done within Galens DSL like in the following example:
 
 **Example of a Galen test**
-´´´Java
+```Java
 @@ set
   url                 http://bs-local.com:4200
   browserstack_hub    http://${browserstack.username}:${browserstack.key}@hub-cloud.browserstack.com/wd/hub
@@ -141,7 +141,7 @@ Additionally, it is also possible to connect Galen with Browserstack to perform 
 Product page on Browserstack - ${deviceName}
   selenium grid ${browserstack_hub} --page ${url} --dc.project "angular-styleguide" --dc.browserstack.local true ${capabilities}
     check layout-tests/specs/product-master.gspec --include ${tags}
-´´´
+```
 
 ### Mock Server
 
@@ -154,7 +154,7 @@ For these purpose there are a lot of frameworks for mocking an HTTP server. We h
 Can be used for simple scenarios.
 
 **Example HTTP Mock Server**
-´´´javascript
+```javascript
 mockHttpServer.on({
   method: 'GET',
   path: '/products',
@@ -165,7 +165,7 @@ mockHttpServer.on({
   },
   delay,
 });
-´´´
+```
 
 **[Mock Server](https://www.mock-server.com/)**
 
@@ -179,7 +179,7 @@ mockHttpServer.on({
 Stubbing:
 
 **Example HTTP Mock Server**
-´´´javascript
+```javascript
 await httpServerMock.mockAnyResponse({
   httpRequest: {
     method: 'POST',
@@ -190,19 +190,19 @@ await httpServerMock.mockAnyResponse({
     body: JSON.stringify({ id: 'productId' }),
   },
 });
-´´´
+```
 Verification:
 
 **Example HTTP Mock Server**
 
-´´´javascript
+```javascript
 await httpServerMock.verify({
   method: 'POST',
   path: '/Product',
   headers: expectedRequestHeaders,
   body: expectedRequestProduct,
 });
-´´´
+```
 
 **[Page Objects](https://webdriver.io/docs/pageobjects/)**
 The goal of using page objects is to abstract any page information away from the actual tests. Ideally, you should store all selectors or specific instructions that are unique for a certain page in a page object, so that you still can run your test after you've completely redesigned your page.
