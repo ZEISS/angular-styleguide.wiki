@@ -65,7 +65,7 @@ body {
 
 ### SCSS features
 
-**Mixins**
+#### Mixins
 
 By using mixins it is possible to reuse styles in your application.
 ```SCSS
@@ -92,7 +92,7 @@ By using mixins it is possible to reuse styles in your application.
 }
 ```
 
-**Nesting**
+#### Nesting
 
 Structure and scope your styles in a clear and hierarchical order by nesting selectors.
 ```SCSS
