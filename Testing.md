@@ -8,7 +8,7 @@ Testing of Angular projects can be done on multiple levels.
 
 **System tests** are UI tests that test the entire system including backend APIs and external services. They provide feedback if the Angular application works as expected, embedded in the system with APIs and services. In contrast to unit tests and UI integration tests, system tests require time to set up the infrastructure before executing the tests. They tend to be flakier because they depend on external dependencies and working infrastructure.
 
-**IMAGE 0**
+![github-wiki_test0](https://user-images.githubusercontent.com/66670603/222402553-6ba90bbb-eefb-4670-bbec-7da647a62ef7.png)
 
 Typically, following the test pyramid, the proportion of tests should put unit tests as a base and have less tests the higher you get in the test pyramid layers. However, some people argue that unit tests do not provide the best cost-benefit ratio for web applications and UI tests should be put into the focus. We do not give a recommendation here as this highly depends on the testing requirements of a project.
 
@@ -20,8 +20,7 @@ The test runner spawns an HTTP server and generates the test runner HTML file fr
 
 On the other hand, the testing framework provides a syntax for assertions in JavaScript / TypeScript. Some testing frameworks, e.g. [Jest](https://jestjs.io/), include a test runner in their framework.
 
-**IMAGE 1**
-
+![github-wiki_test1](https://user-images.githubusercontent.com/66670603/222402617-3d922359-06d3-44d2-9cb9-46722d01bc91.png)
 
 ### Testing Observables
 
