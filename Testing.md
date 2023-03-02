@@ -30,7 +30,7 @@ In our example application you can find an [example for a marble test](https://g
 
 ## UI Integration Tests
 
-### Overview
+#### Overview
 
 There are several frameworks on the market for automating UI integration tests for Angular web applications.
 
