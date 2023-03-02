@@ -22,6 +22,7 @@ On the other hand, the testing framework provides a syntax for assertions in Jav
 
 **IMAGE 1**
 
+
 ### Testing Observables
 
 Testing code with RxJS Observables is tricky. Whereas simple scenarios can be tested subscribing to the observable, asserting and then calling the done() callback, this approach has its limitations, especially when the observable emits multiple values or at a certain time. For this reason we recommend to use [marble testing](https://mokkapps.de/blog/how-i-write-marble-tests-for-rxjs-observables-in-angular/) to have stable and readable tests with an intuitive visual representation of the stream.
@@ -81,6 +82,7 @@ Based on our experiences with the testing frameworks we recommend **Playwright**
 
 For project migrations from protractor or if its needed to test specific browser versions we recommend **Webdriver.io**.
 
+
 ### Cross Browser and Cross Platform testing
 
 In case there is the need in the project for testing different browsers, operating systems and platforms you can use [Browserstack](https://www.browserstack.com/).
@@ -88,6 +90,7 @@ In case there is the need in the project for testing different browsers, operati
 The service provides the possibility to execute UI integration tests for the desired capabilities (combination of browser, OS and platform) on real remote devices.
 
 Playwright and Webdriver.io can be used with the BrowserStack Automate service as well.
+
 
 ### Layout Tests
 
@@ -142,6 +145,7 @@ Product page on Browserstack - ${deviceName}
   selenium grid ${browserstack_hub} --page ${url} --dc.project "angular-styleguide" --dc.browserstack.local true ${capabilities}
     check layout-tests/specs/product-master.gspec --include ${tags}
 ```
+
 
 ### Mock Server
 
