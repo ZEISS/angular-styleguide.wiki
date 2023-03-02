@@ -30,35 +30,35 @@ In our example application you can find an [example for a marble test](https://g
 
 ## UI Integration Tests
 
-#### Overview
+### Overview
 
 There are several frameworks on the market for automating UI integration tests for Angular web applications.
 
-**[Cypress](https://www.cypress.io/)**
+#### [Cypress](https://www.cypress.io/)
 
 * most used framework in angular community
 * first stable version in 2017
 * own test runner and tool set
 
-**[Playwright](https://playwright.dev/)**
+#### [Playwright](https://playwright.dev/)
 
 * Developed by Microsoft
 * not based on selenium webdriver
 * limited BrowserStack support
 
-**[Webdriver.io](https://webdriver.io/)**
+#### [Webdriver.io](https://webdriver.io/)
 
 * on the market since 2014
 * selenium based
 * big feature set with helper methods and syntactic sugar
 
-**[TestCafé](https://testcafe.io/)**
+#### [TestCafé](https://testcafe.io/)
 
 * less used in the community
 * not selenium based
 * own url proxy to emulate DOM API and JavaScript into the browser
 
-**Comparison**
+#### Comparison
 
 To choose the right framework for testing it always depends on your project needs.
 
@@ -75,7 +75,7 @@ To choose the right framework for testing it always depends on your project need
 |Migration from Protractor|o|o|++|-|
 |Future-proofness|++|+|+|o|
 
-**Recommendation**
+#### Recommendation
 
 Based on our experiences with the testing frameworks we recommend **Playwright** for projects with low test requirements (just the most recent browser version needs to be supported etc.) because of the fast test execution and the big feature set.
 
@@ -149,7 +149,7 @@ In the layer of UI Integration tests it is needed to mock some dependencies, for
 
 For these purpose there are a lot of frameworks for mocking an HTTP server. We have two frameworks that we using and recommend.
 
-**[Mock HTTP Server](https://github.com/spreaker/node-mock-http-server)**
+#### [Mock HTTP Server](https://github.com/spreaker/node-mock-http-server)
 
 Can be used for simple scenarios.
 
@@ -167,7 +167,7 @@ mockHttpServer.on({
 });
 ```
 
-**[Mock Server](https://www.mock-server.com/)**
+#### [Mock Server](https://www.mock-server.com/)
 
 * Advantages:
 * Client libraries already available (java, node/javascript/typescript)
@@ -204,7 +204,8 @@ await httpServerMock.verify({
 });
 ```
 
-**[Page Objects](https://webdriver.io/docs/pageobjects/)**
+#### [Page Objects](https://webdriver.io/docs/pageobjects/)
+
 The goal of using page objects is to abstract any page information away from the actual tests. Ideally, you should store all selectors or specific instructions that are unique for a certain page in a page object, so that you still can run your test after you've completely redesigned your page.
 
 ## System Tests
