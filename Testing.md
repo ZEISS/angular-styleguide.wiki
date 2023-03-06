@@ -1,6 +1,6 @@
 ## Introduction
 
-Testing of Angular projects can be done on multiple levels.
+[Testing](https://angular.io/guide/testing) of Angular projects can be done on multiple levels.
 
 **Unit tests** work on the lowest level and test small units like components and services. They are easy to implement and have fast execution times, so they can provide early feedback without incurring high cost.
 
@@ -95,7 +95,7 @@ Playwright and Webdriver.io can be used with the BrowserStack Automate service a
 
 In case there is the need in the project for layout testing, especially for responsiveness testing, we can recommend the framework [Galen](http://galenframework.com/).
 
-It's a Java based framework for layout and responsiveness testing providing an own domain-specific language (DSL).
+It's a [Java](https://www.java.com/de/) based framework for layout and responsiveness testing providing an own domain-specific language (DSL).
 
 Expectations can be formulated as properties (e.g. height / width) of a certain DOM element and its relations to other elements, e.g., positioning, spacing etc.
 
