@@ -100,8 +100,8 @@ Functions that have side effects and/or use Angular's dependency injection mecha
                 /substore2
             /model
                 - domain-specific-logic1.ts
-            - module1.module.ts
-            - module1.routing-module.ts
+                - module1.module.ts
+                - module1.routing-module.ts
             /shared // <-- provided by the domain with subject-related reference
                 /components
                 /services
