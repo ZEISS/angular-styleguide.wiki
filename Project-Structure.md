@@ -31,7 +31,7 @@ _Subject-related domains represent subject-related epics. This means that user s
 
 _Agile teams are usually organized on a technical and interdisciplinary basis, not on a technical level. Accordingly, the parallel work of several teams in large projects is easier by thinking and structuring in "subject-related modules" aka domains._
 
-## Subject-related, application wide elements (src/app/shared)
+## Subject-related, application wide elements ([src/app/shared](https://github.com/ZEISS/angular-styleguide/tree/main/src/app/shared))
 
 Within the shared-folder on app-level there are technically independent components like controls, utils (pure functions, pipes, etc.) and services. These are encapsulated in a module and loaded directly via the app module.
 
@@ -39,7 +39,7 @@ _Reason:_
 
 _Subject-related elements must be structured in a technically independent manner._
 
-## Modell (src/model)
+## Modell ([src/model](https://github.com/ZEISS/angular-styleguide/tree/main/src/model))
 
 In the model folder all data types and possible business logic are kept. Data types can be organized in packages.
 
@@ -47,7 +47,7 @@ _Reason:_
 
 _Data types and their structure already represent a certain subject-related logic and are decoupled from the UI elements by a separate structure. In addition, they very often intersect several domains and are therefore difficult to assign to a domain._
 
-## Support (src/support)
+## Support ([src/support](https://github.com/ZEISS/angular-styleguide/tree/main/src/support))
 
 In the support folder the root-store for the whole application is stored as well as testing files that are relevant for the whole application. In general, the support folder contains technical and infrastructural components and configuration.
 
