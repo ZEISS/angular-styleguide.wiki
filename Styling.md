@@ -22,7 +22,7 @@ There are ways to avoid view encapsulation: for example global style sheet files
 
 Consider preparing your project to incorporate different themes. In the example project, we allow switching between a light and dark theme.
 
-Consider using SCSS variables for static values to benefit from build-time checks:
+Consider using [SCSS variables](https://sass-lang.com/documentation/variables) for static values to benefit from build-time checks:
 
 **[colors.scss](https://github.com/ZEISS/angular-styleguide/blob/main/src/support/styling/colors.scss)**
 ```SCSS
@@ -35,7 +35,7 @@ $color-dark-gray: #1f1f1f;
 ```
 If one of the variables is referenced somewhere and deleted here, SCSS will raise a build error.
 
-CSS custom properties instead allow for dynamic changes during the runtime. An example use case could be the theme switching functionality:
+[CSS custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) instead allow for dynamic changes during the runtime. An example use case could be the theme switching functionality:
 
 **[dark-theme.scss](https://github.com/ZEISS/angular-styleguide/blob/main/src/support/styling/dark-theme.scss)**
 ```SCSS
@@ -65,7 +65,7 @@ body {
 
 ### SCSS features
 
-#### Mixins
+#### [Mixins](https://sass-lang.com/documentation/at-rules/mixin)
 
 By using mixins it is possible to reuse styles in your application.
 ```SCSS
@@ -92,7 +92,7 @@ By using mixins it is possible to reuse styles in your application.
 }
 ```
 
-#### Nesting
+#### [Nesting](https://sass-lang.com/documentation/style-rules#nesting)
 
 Structure and scope your styles in a clear and hierarchical order by nesting selectors.
 ```SCSS
