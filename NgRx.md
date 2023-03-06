@@ -9,7 +9,7 @@ Our main reasons for using NgRx are:
     * difficult to maintain distributed states 
     * easier access to information
     * clear dependencies
-* based on RxJS 
+* based on [RxJS](https://rxjs.dev/) 
     * good integration in Angular
     * reactive programming
 * immutability for change detection
@@ -22,7 +22,7 @@ Our main reasons for using NgRx are:
 ## Benefits
 
 * caching for selectors
-* better debugging
+* better [debugging](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=de)
 * better performance
 * provides best practices and pattern
 * cleaner code
