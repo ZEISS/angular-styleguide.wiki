@@ -34,9 +34,9 @@ Prettier can format most of the source files used in Angular projects such as Ty
 
 ## Stylesheet Linting
 
-For stylesheets like CSS or SCSS there is a special linter named stylelint. Example rules are member ordering, unknown selectors, allowed units.
+For stylesheets like CSS or SCSS there is a special linter named [stylelint](https://stylelint.io/). Example rules are member ordering, unknown selectors, allowed units.
 
-Common stylelint rulesets typically also contain formatting rules such as line lengths. Since we recommend to format the code with prettier (see next section) we recommend to exclude formatting rules (or more precisely: prettier rules) from the stylelint configuration. All you need to do is adding the stylelint-config-prettier ruleset to the stylelint config:
+Common [stylelint](https://stylelint.io/) rulesets typically also contain formatting rules such as line lengths. Since we recommend to format the code with prettier (see next section) we recommend to exclude formatting rules (or more precisely: prettier rules) from the stylelint configuration. All you need to do is adding the stylelint-config-prettier ruleset to the stylelint config:
 
 **[.stylelintrc.json](https://github.com/ZEISS/angular-styleguide/blob/main/.stylelintrc.json)**
 ```JSON
@@ -50,7 +50,7 @@ Common stylelint rulesets typically also contain formatting rules such as line l
 }
 ```
 
-## Commit Hooks
+## [Commit Hooks](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks)
 
 In order to keep the code in your repository consistent according to the linting and formatting rules, the linter and formatter should be executed as part of your CI builds. If you want to get one step further and prevent bad code from being committed and hence pushed to a shared repository, you could add a commit hook. This hook will be triggered before every commit and could be configured to execute the linter and formatter. If the hook raises any errors the commit will be rejected.
 
