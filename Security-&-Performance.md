@@ -3,7 +3,7 @@
 There are 3 big topics about security in Angular applications:
 * Vulnerabilities
 * HTTP security headers
-* Sanitizer
+* [Sanitizer](https://angular.io/api/core/Sanitizer)
 
 ### Vulnerabilities
 
@@ -19,7 +19,7 @@ On overview about protecting your application could be found [here](https://www.
 
 A check can be done for example via [snyk's Website Vulnerability Scanner](https://snyk.io/website-scanner/).
 
-### Sanitizer
+### [Sanitizer](https://angular.io/api/core/Sanitizer)
 
 Sanitization is the inspection of an untrusted value, turning it into a value that is safe to insert into the DOM. More info can be found in the [Angular Docs](https://angular.io/guide/security#sanitization-and-security-contexts).
 

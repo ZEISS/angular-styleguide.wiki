@@ -1,4 +1,4 @@
-In the sample application, the aspects of the style guide listed in this wiki are applied. The sample application represents a small online shop for ice cream 🍦
+In the [sample application](https://github.com/ZEISS/angular-styleguide), the aspects of the style guide listed in this wiki are applied. The sample application represents a small online shop for ice cream 🍦
 
 The application can be viewed and cloned from the [associated repository](https://github.com/ZEISS/angular-styleguide).
 

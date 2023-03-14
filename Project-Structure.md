@@ -1,4 +1,4 @@
-This article shows how an Angular project can be structured.
+This article shows how an Angular project can be structured. The actual structure of our example application can be viewed in the [repository](https://github.com/ZEISS/angular-styleguide). The basic structure is shown here:
 
 ```
 /src
@@ -18,10 +18,11 @@ This article shows how an Angular project can be structured.
       /store
       /testing
 ```
+In the [last section](https://github.com/ZEISS/angular-styleguide/wiki/Project-Structure#template) a more detailed basic structure is shown.
 
 ## Subject-related domains (src/app/domainX)
 
-Subject-related domains are substructured into sub-domains, components, services and Redux-store elements. Additionally they encapsulate child elements and modules in a domain module. Within a domain, shared or cross-domain elements are kept in a shared folder within the domain and encapsulated in a separate module. This allows other domains to use shared elements via the separate shared module without having to load the remaining non-shared elements of the modules
+Subject-related domains are substructured into subdomains, components, services and Redux-store elements. Additionally, they encapsulate child elements and modules in a domain module. Within a domain, shared or cross-domain elements are kept in a shared folder within the domain and encapsulated in a separate module. This allows other domains to use shared elements via the separate shared module without having to load the remaining non-shared elements of the modules. In our example application a subject-related domain would be the [catalog](https://github.com/ZEISS/angular-styleguide/tree/main/src/app/catalog) with its subdomain [product](https://github.com/ZEISS/angular-styleguide/tree/main/src/app/catalog/product).
 
 _Reason:_
 
@@ -33,7 +34,7 @@ _Agile teams are usually organized on a technical and interdisciplinary basis, n
 
 ## Subject-related, application wide elements ([src/app/shared](https://github.com/ZEISS/angular-styleguide/tree/main/src/app/shared))
 
-Within the shared-folder on app-level there are technically independent components like controls, utils (pure functions, pipes, etc.) and services. These are encapsulated in a module and loaded directly via the app module.
+Within the shared-folder on app-level there are technically independent components like controls, utils (pure functions, pipes, etc.) and services. This is also a good place to define [global types](https://github.com/ZEISS/angular-styleguide/blob/main/src/app/shared/global.types.ts), that are often used. These are encapsulated in a module and loaded directly via the app module.
 
 _Reason:_
 
@@ -41,7 +42,7 @@ _Subject-related elements must be structured in a technically independent manner
 
 ## Modell ([src/model](https://github.com/ZEISS/angular-styleguide/tree/main/src/model))
 
-In the model folder all data types and possible business logic are kept. Data types can be organized in packages.
+In the model folder all data types (objects) and possible business logic are kept. Data types (objects) can be organized in packages.
 
 _Reason:_
 
@@ -67,7 +68,7 @@ Pure functions that don't have side effects must be put in a separate file in th
 
 ### Non-pure functions (functions with side effects)
 
-Functions that have side effects and/or use Angular's dependency injection mechanism must be put in Angular services.
+Functions that have side effects and/or use Angular's dependency injection mechanism must be put in Angular [services](https://angular.io/guide/architecture-services).
 
 ## Template
 

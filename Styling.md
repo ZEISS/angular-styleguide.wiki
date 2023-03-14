@@ -18,11 +18,11 @@ There are ways to avoid view encapsulation: for example global style sheet files
 
 ### Modern CSS Features
 
-**Apply shared properties like colors and fonts through var & prepare for themes**
+**Apply shared properties like colors and fonts through [var](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) & prepare for themes**
 
 Consider preparing your project to incorporate different themes. In the example project, we allow switching between a light and dark theme.
 
-Consider using [SCSS variables](https://sass-lang.com/documentation/variables) for static values to benefit from build-time checks:
+We recommend using [SCSS variables](https://sass-lang.com/documentation/variables) for static values to benefit from build-time checks:
 
 **[colors.scss](https://github.com/ZEISS/angular-styleguide/blob/main/src/support/styling/colors.scss)**
 ```SCSS

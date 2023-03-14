@@ -24,7 +24,7 @@ On the other hand, the testing framework provides a syntax for assertions in Jav
 
 ### Testing Observables
 
-Testing code with RxJS Observables is tricky. Whereas simple scenarios can be tested subscribing to the observable, asserting and then calling the done() callback, this approach has its limitations, especially when the observable emits multiple values or at a certain time. For this reason we recommend to use [marble testing](https://mokkapps.de/blog/how-i-write-marble-tests-for-rxjs-observables-in-angular/) to have stable and readable tests with an intuitive visual representation of the stream.
+Testing code with RxJS [Observables](https://rxjs.dev/guide/observable) is tricky. Whereas simple scenarios can be tested subscribing to the observable, asserting and then calling the done() callback, this approach has its limitations, especially when the observable emits multiple values or at a certain time. For this reason we recommend to use [marble testing](https://mokkapps.de/blog/how-i-write-marble-tests-for-rxjs-observables-in-angular/) to have stable and readable tests with an intuitive visual representation of the stream.
 
 In our example application you can find an [example for a marble test](https://github.com/ZEISS/angular-styleguide/blob/main/src/support/testing/observable-helper.ts).
 
@@ -81,6 +81,8 @@ Based on our experiences with the testing frameworks we recommend **Playwright**
 
 For project migrations from protractor or if its needed to test specific browser versions we recommend **Webdriver.io**.
 
+Both of these testing frameworks are  used in our example application ([WebdriverIO test](https://github.com/ZEISS/angular-styleguide/tree/main/e2e-wdio) - [Playwright test](https://github.com/ZEISS/angular-styleguide/tree/main/e2e-playwright)).
+
 
 ### Cross Browser and Cross Platform testing
 
@@ -88,14 +90,14 @@ In case there is the need in the project for testing different browsers, operati
 
 The service provides the possibility to execute UI integration tests for the desired capabilities (combination of browser, OS and platform) on real remote devices.
 
-Playwright and Webdriver.io can be used with the BrowserStack Automate service as well.
+Playwright and Webdriver.io can be used with the [BrowserStack Automate](https://www.browserstack.com/automate) service as well.
 
 
 ### Layout Tests
 
 In case there is the need in the project for layout testing, especially for responsiveness testing, we can recommend the framework [Galen](http://galenframework.com/).
 
-It's a [Java](https://www.java.com/de/) based framework for layout and responsiveness testing providing an own domain-specific language (DSL).
+It's a [Java](https://www.java.com/de/) based framework for layout and responsiveness testing providing an own [domain-specific language (DSL)](http://galenframework.com/docs/reference-galen-spec-language-guide/).
 
 Expectations can be formulated as properties (e.g. height / width) of a certain DOM element and its relations to other elements, e.g., positioning, spacing etc.
 
@@ -126,7 +128,9 @@ Expectations can be formulated as properties (e.g. height / width) of a certain 
     centered horizontally inside header
     below header.title
 ```
-Additionally, it is also possible to connect Galen with Browserstack to perform cross platform and cross browser tests. Related configurations can be done within Galens DSL like in the following example:
+See a Galen specification from the example application [here](https://github.com/ZEISS/angular-styleguide/blob/main/layout-tests/specs/product-master.gspec).
+
+Additionally, it is also possible to connect Galen with Browserstack to perform cross-platform and cross browser tests. Related configurations can be done within Galens [DSL](http://galenframework.com/docs/reference-galen-spec-language-guide/) like in the following example:
 
 **Example of a Galen test**
 ```Java
@@ -144,13 +148,13 @@ Product page on Browserstack - ${deviceName}
   selenium grid ${browserstack_hub} --page ${url} --dc.project "angular-styleguide" --dc.browserstack.local true ${capabilities}
     check layout-tests/specs/product-master.gspec --include ${tags}
 ```
-
+You can view the Galen test file in the example application [repo](https://github.com/ZEISS/angular-styleguide/blob/main/layout-tests/tests/app-browserstack.test).
 
 ### Mock Server
 
 In the layer of UI Integration tests it is needed to mock some dependencies, for example the own backend or other external services.
 
-For these purpose there are a lot of frameworks for mocking an HTTP server. We have two frameworks that we using and recommend.
+For these purpose there are a lot of frameworks for mocking an HTTP server. We have two frameworks that we are using and recommend.
 
 #### [Mock HTTP Server](https://github.com/spreaker/node-mock-http-server)
 

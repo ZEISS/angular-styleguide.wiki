@@ -6,7 +6,7 @@ A linter statically analyzes the code against a set of rules. Examples are namin
 
 With current Angular projects, [eslint](https://eslint.org/) is the default linter. While there are common rulesets for TypeScript and JavaScript available on the internet, there are also rulesets specifically for Angular code.
 
-Common eslint rulesets typically also contain formatting rules such as line lengths. Since we recommend to format the code with prettier (see next section) we recommend to exclude formatting rules (or more precisely: prettier rules) from the eslint configuration. All you need to do is adding the prettier ruleset to the eslint config:
+Common eslint rulesets typically also contain formatting rules such as line lengths. Since we recommend to format the code with [prettier](https://prettier.io/) (see next section) we recommend to exclude formatting rules (or more precisely: prettier rules) from the eslint configuration. All you need to do is adding the prettier ruleset to the [eslint config](https://eslint.org/docs/latest/use/configure/:
 
 **[eslintrc.json](https://github.com/ZEISS/angular-styleguide/blob/main/.eslintrc.json)**
 ```JSON
@@ -36,7 +36,7 @@ Prettier can format most of the source files used in Angular projects such as Ty
 
 For stylesheets like CSS or SCSS there is a special linter named [stylelint](https://stylelint.io/). Example rules are member ordering, unknown selectors, allowed units.
 
-Common [stylelint](https://stylelint.io/) rulesets typically also contain formatting rules such as line lengths. Since we recommend to format the code with prettier (see next section) we recommend to exclude formatting rules (or more precisely: prettier rules) from the stylelint configuration. All you need to do is adding the stylelint-config-prettier ruleset to the stylelint config:
+Common [stylelint](https://stylelint.io/) rulesets typically also contain formatting rules such as line lengths. Since we recommend to format the code with [prettier](https://prettier.io/) we recommend to exclude formatting rules from the stylelint configuration. All you need to do is adding the stylelint-config-prettier ruleset to the [stylelint config](https://stylelint.io/user-guide/configure/):
 
 **[.stylelintrc.json](https://github.com/ZEISS/angular-styleguide/blob/main/.stylelintrc.json)**
 ```JSON
