@@ -40,7 +40,7 @@ _Reason:_
 
 _Subject-related elements must be structured in a technically independent manner._
 
-## Modell ([src/model](https://github.com/ZEISS/angular-styleguide/tree/main/src/model))
+## Model ([src/model](https://github.com/ZEISS/angular-styleguide/tree/main/src/model))
 
 In the model folder all data types (objects) and possible business logic are kept. Data types (objects) can be organized in packages.
 
