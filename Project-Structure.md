@@ -38,7 +38,7 @@ _Scenarios for better using modules:_
 
 ## Subject-related domains (src/app/domainX)
 
-Subject-related domains are substructured into subdomains, components, services and Redux-store elements. Additionally, they encapsulate child elements and modules in a domain module. Within a domain, shared or cross-domain elements are kept in a shared folder within the domain and encapsulated in a separate module. This allows other domains to use shared elements via the separate shared module without having to load the remaining non-shared elements of the modules. In our example application a subject-related domain would be the [catalog](https://github.com/ZEISS/angular-styleguide/tree/main/src/app/catalog) with its subdomain [product](https://github.com/ZEISS/angular-styleguide/tree/main/src/app/catalog/product).
+Subject-related domains are substructured into subdomains, components, services and Redux-store elements. Additionally, they encapsulate child elements and packages in a domain package. Within a domain, shared or cross-domain elements are kept in a shared folder within the domain and encapsulated in a separate package. This allows other domains to use shared elements via the separate shared package without having to load the remaining non-shared elements of the packages. In our example application a subject-related domain would be the [catalog](https://github.com/ZEISS/angular-styleguide/tree/main/src/app/catalog) with its subdomain [product](https://github.com/ZEISS/angular-styleguide/tree/main/src/app/catalog/product).
 
 _Reason:_
 
@@ -46,11 +46,11 @@ _Since UIs are usually structured according to the needs of the user, a good rel
 
 _Subject-related domains represent subject-related epics. This means that user stories are limited to the domain-specific parts of the code, making it easier to work in parallel on different branches and then merge and integrate._
 
-_Agile teams are usually organized on a technical and interdisciplinary basis, not on a technical level. Accordingly, the parallel work of several teams in large projects is easier by thinking and structuring in "subject-related modules" aka domains._
+_Agile teams are usually organized on a technical and interdisciplinary basis, not on a technical level. Accordingly, the parallel work of several teams in large projects is easier by thinking and structuring in "subject-related packages" aka domains._
 
 ## Subject-related, application wide elements ([src/app/shared](https://github.com/ZEISS/angular-styleguide/tree/main/src/app/shared))
 
-Within the shared-folder on app-level there are technically independent components like controls, utils (pure functions, pipes, etc.) and services. This is also a good place to define [global types](https://github.com/ZEISS/angular-styleguide/blob/main/src/app/shared/global.types.ts), that are often used. These are encapsulated in a module and loaded directly via the app module.
+Within the shared-folder on app-level there are technically independent components like controls, utils (pure functions, pipes, etc.) and services. This is also a good place to define [global types](https://github.com/ZEISS/angular-styleguide/blob/main/src/app/shared/global.types.ts), that are often used. These are encapsulated in a package and loaded directly via the app configuration.
 
 _Reason:_
 
