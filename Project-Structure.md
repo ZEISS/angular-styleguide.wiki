@@ -117,12 +117,11 @@ Functions that have side effects and/or use Angular's dependency injection mecha
                 /substore2
             /model
                 - domain-specific-logic1.ts
-                - module1.module.ts
-                - module1.routing-module.ts
             /shared // <-- provided by the domain with subject-related reference
                 /components
                 /services
-                - domain1.shared.module.ts
+            - module1.module.ts // <-- just in case of a module-based domain
+            - module1.routing-module.ts // <-- just in case of a module-based domain
         /domain2
         /domain3
         /shared // <-- application wide without subject-related reference
@@ -134,7 +133,6 @@ Functions that have side effects and/or use Angular's dependency injection mecha
                     - component1.component.spec.ts
                 /component2
                 /component3
-                - shared-components.module.ts
             /services
                 /service1
                     - service1.service.ts
@@ -144,7 +142,8 @@ Functions that have side effects and/or use Angular's dependency injection mecha
         - app.component.html
         - app.component.ts
         - app.component.spec.ts
-        - app.module.ts
+        - app.config.ts
+        - app.routes.ts
     /assets
     /environments
     /model
