@@ -20,6 +20,22 @@ This article shows how an Angular project can be structured. The actual structur
 ```
 In the [last section](https://github.com/ZEISS/angular-styleguide/wiki/Project-Structure#template) a more detailed basic structure is shown.
 
+## Standalone Components vs. Modules
+
+Prior to Angular 15 all applications have been structured by using Angular modules for the domains and packages. Since version 15 the concept of [Standalone Components](https://angular.io/guide/standalone-components) became stable. Together with several Standalone API's this concept became a simple and lightweight alternative to the module-based approach, which fits bets for most scenarios. Therefore the Standalone Components are the preferred approach for the structure definition shown here.
+
+Nevertheless, there are scenarios where the module-based approach is better suited. That's not a problem, both concepts can be integrated in both directions flawlessly. This is also demonstrated in the example application of this styleguide.
+
+_Scenarios for better using modules:_
+
+- When a module has internal components which are not intended to be re-used by other components
+  - A module does not exports internal components
+  - However, a package of standalone components can [use EcmaScript barrels](https://www.angulararchitects.io/blog/angulars-future-without-ngmodules-part-2-what-does-that-mean-for-our-architecture/) for allowing re-use of the exported components only
+- When tightly integrated components of a complex package need to use their internals across the entire module
+  - But that might be caused by design problems of missing separation then
+- When having a package of similar components to avoid redundant definitions of providers etc. by using one module definition
+- During migration of existing Angular applications to the Standalone approach (just a temporary usage of modules)
+
 ## Subject-related domains (src/app/domainX)
 
 Subject-related domains are substructured into subdomains, components, services and Redux-store elements. Additionally, they encapsulate child elements and modules in a domain module. Within a domain, shared or cross-domain elements are kept in a shared folder within the domain and encapsulated in a separate module. This allows other domains to use shared elements via the separate shared module without having to load the remaining non-shared elements of the modules. In our example application a subject-related domain would be the [catalog](https://github.com/ZEISS/angular-styleguide/tree/main/src/app/catalog) with its subdomain [product](https://github.com/ZEISS/angular-styleguide/tree/main/src/app/catalog/product).
