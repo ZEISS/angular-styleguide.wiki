@@ -165,7 +165,6 @@ Functions that have side effects and/or use Angular's dependency injection mecha
             - root.actions.ts
             - root.epics.ts
             - root.reducer.ts
-            - store.module.ts
         /testing
             - observable.matchers.ts
     - main.ts
