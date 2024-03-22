@@ -83,13 +83,13 @@ For projects with more extensive testing requirements, we recommend either **Web
 Both of these testing frameworks are used in our example application ([WebdriverIO test](https://github.com/ZEISS/angular-styleguide/tree/main/e2e-wdio) - [Playwright test](https://github.com/ZEISS/angular-styleguide/tree/main/e2e-playwright)).
 
 
-### Cross Browser and Cross Platform testing
+### Cross Browser and Cross Platform Testing
 
-In case there is the need in the project for testing different browsers, operating systems and platforms you can use [Browserstack](https://www.browserstack.com/).
+If there is a need in the project for testing different browsers, operating systems, and platforms you can use [BrowserStack](https://www.browserstack.com/).
 
-The service provides the possibility to execute UI integration tests for the desired capabilities (combination of browser, OS and platform) on real remote devices.
+The service provides the ability to execute UI integration tests for the desired capabilities (combination of browser, OS and platform) on real remote devices.
 
-Playwright and Webdriver.io can be used with the [BrowserStack Automate](https://www.browserstack.com/automate) service as well.
+Playwright and Webdriver.io can also be used with the [BrowserStack Automate](https://www.browserstack.com/automate) service.
 
 
 ### Layout Tests
@@ -149,11 +149,11 @@ Product page on Browserstack - ${deviceName}
 ```
 You can view the Galen test file in the example application [repo](https://github.com/ZEISS/angular-styleguide/blob/main/layout-tests/tests/app-browserstack.test).
 
-### Mock Server
+### Mock Servers
 
-In the layer of UI Integration tests it is needed to mock some dependencies, for example the own backend or other external services.
+In the layer of UI Integration tests it is necessary to mock some dependencies, such as the own backend or other external services.
 
-For these purpose there are a lot of frameworks for mocking an HTTP server. We have two frameworks that we are using and recommend.
+For this purpose, there are many frameworks for mocking an HTTP server. We are currently using and recommending two frameworks:
 
 #### [Mock HTTP Server](https://github.com/spreaker/node-mock-http-server)
 
@@ -216,4 +216,4 @@ The goal of using page objects is to abstract any page information away from the
 
 ## System Tests
 
-For testing the whole system with all its dependencies, we are using the same frameworks as for UI integration tests, but without any mocking. No separate recommendations needed here.
+For testing the entire system with all its dependencies, we are using the same frameworks as for UI integration tests, but without any mocking. Therefore, no separate recommendations are needed here.
