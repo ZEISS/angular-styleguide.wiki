@@ -210,7 +210,7 @@ await httpServerMock.verify({
 });
 ```
 
-#### [Page Objects](https://webdriver.io/docs/pageobjects/)
+### [Page Objects](https://webdriver.io/docs/pageobjects/)
 
 The goal of using page objects is to abstract any page information away from the actual tests. Ideally, you should store all selectors or specific instructions that are unique for a certain page in a page object, so that you still can run your test after you've completely redesigned your page.
 
