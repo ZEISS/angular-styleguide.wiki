@@ -2,15 +2,15 @@
 
 [Testing](https://angular.io/guide/testing) of Angular projects can be done on multiple levels.
 
-**Unit tests** work on the lowest level and test small units like components and services. They are easy to implement and have fast execution times, so they can provide early feedback without incurring high cost.
+**Unit tests** work on the lowest level and test small units, such as components and services. They are easy to implement and have fast execution times, so they can provide early feedback without incurring high cost.
 
-**UI integration tests** operate on the running application, automating browser interaction, and hence test not only individual units but the integration of these units including UI. Backend APIs and external services are mocked. UI integration tests require more implementation effort as unit tests and have longer execution times.
+**UI integration tests** operate on the running application, automating browser interaction, and hence test not only individual units but the integration of these units including UI. Backend APIs and external services are mocked. UI integration tests require more implementation effort than unit tests and have longer execution times.
 
-**System tests** are UI tests that test the entire system including backend APIs and external services. They provide feedback if the Angular application works as expected, embedded in the system with APIs and services. In contrast to unit tests and UI integration tests, system tests require time to set up the infrastructure before executing the tests. They tend to be flakier because they depend on external dependencies and working infrastructure.
+**System tests** are UI tests that test the entire system, including backend APIs and external services. They provide feedback on whether the Angular application works as expected, embedded in the system with APIs and services. Unlike unit tests and UI integration tests, system tests require time to set up the infrastructure before executing the tests. They tend to be flakier because they depend on external dependencies and working infrastructure.
 
 ![github-wiki_test0](https://user-images.githubusercontent.com/66670603/222402553-6ba90bbb-eefb-4670-bbec-7da647a62ef7.png)
 
-Typically, following the test pyramid, the proportion of tests should put unit tests as a base and have less tests the higher you get in the test pyramid layers. However, some people argue that unit tests do not provide the best cost-benefit ratio for web applications and UI tests should be put into the focus. We do not give a recommendation here as this highly depends on the testing requirements of a project.
+Typically, following the test pyramid, the proportion of tests should put unit tests at the base and have fewer tests the higher you get in the test pyramid layers. However, some people argue that unit tests do not provide the best cost-benefit ratio for web applications, and UI tests should be the focus. We do not give a recommendation here as this highly depends on the testing requirements of a project.
 
 ## Unit Tests
 
@@ -36,52 +36,51 @@ There are several frameworks on the market for automating UI integration tests f
 
 #### [Cypress](https://www.cypress.io/)
 
-* most used framework in angular community
+* most used framework in Angular community
 * first stable version in 2017
 * own test runner and tool set
 
 #### [Playwright](https://playwright.dev/)
 
-* Developed by Microsoft
-* not based on selenium webdriver
-* limited BrowserStack support
+* developed by Microsoft
+* not based on WebDriver API
+* pretty fast
 
 #### [Webdriver.io](https://webdriver.io/)
 
 * on the market since 2014
-* selenium based
+* based on WebDriver API
 * big feature set with helper methods and syntactic sugar
 
 #### [TestCafé](https://testcafe.io/)
 
 * less used in the community
-* not selenium based
-* own url proxy to emulate DOM API and JavaScript into the browser
+* not based on WebDriver API
+* own URL proxy to emulate DOM API and JavaScript into the browser
 
 #### Comparison
 
-To choose the right framework for testing it always depends on your project needs.
+When choosing the right framework for testing, it always depends on your project needs. Consider the following:
 
-* Which browsers/versions needs to be supported?
+* Which browsers/versions need to be supported?
 * Is mobile support needed?
 * Is the feature set sufficient to test all of the business logic?
 
 |Criterion|Cypress|Playwright|Webdriver.io|TestCafé|
 |----|----|----|----|----|
 |Browser support (and versions)|o|+|++|++|
-|Mobile support|++|+|++|++|
+|Mobile support|++|++|++|++|
 |Feature set|+|++|++|+|
-|Execution time|+|+|o|+|
-|Migration from Protractor|o|o|++|-|
-|Future-proofness|++|+|+|o|
+|Execution time|+|++|o|+|
+|Future-proofness|+|+|+|o|
 
 #### Recommendation
 
-Based on our experiences with the testing frameworks we recommend **Playwright** for projects with low test requirements (just the most recent browser version needs to be supported etc.) because of the fast test execution and the big feature set.
+Based on our experiences with the testing frameworks, we recommend **Playwright** for projects with low testing requirements (such as supporting only the most recent browser version) due to its fast execution and big feature set.
 
-For project migrations from protractor or if its needed to test specific browser versions we recommend **Webdriver.io**.
+For projects with more extensive testing requirements, we recommend either **Webdriver.io** or **Playwright**. While Playwright offers fast execution times, Webdriver.io offers more testing capabilities as specified by the WebDriver protocol.
 
-Both of these testing frameworks are  used in our example application ([WebdriverIO test](https://github.com/ZEISS/angular-styleguide/tree/main/e2e-wdio) - [Playwright test](https://github.com/ZEISS/angular-styleguide/tree/main/e2e-playwright)).
+Both of these testing frameworks are used in our example application ([WebdriverIO test](https://github.com/ZEISS/angular-styleguide/tree/main/e2e-wdio) - [Playwright test](https://github.com/ZEISS/angular-styleguide/tree/main/e2e-playwright)).
 
 
 ### Cross Browser and Cross Platform testing
