@@ -91,64 +91,6 @@ The service provides the ability to execute UI integration tests for the desired
 
 Playwright and Webdriver.io can also be used with the [BrowserStack Automate](https://www.browserstack.com/automate) service.
 
-
-### Layout Tests
-
-In case there is the need in the project for layout testing, especially for responsiveness testing, we can recommend the framework [Galen](http://galenframework.com/).
-
-It's a [Java](https://www.java.com/de/) based framework for layout and responsiveness testing providing an own [domain-specific language (DSL)](http://galenframework.com/docs/reference-galen-spec-language-guide/).
-
-Expectations can be formulated as properties (e.g. height / width) of a certain DOM element and its relations to other elements, e.g., positioning, spacing etc.
-
-**Example of a Galen specification (gspec)**
-```Java
-@objects
-  header        app-product-master header
-    title       h1
-    subtitle    h2
- 
-== Header ==
- 
-  header:
-    width 100 % of screen/width
- 
-  @on desktop
-    header:
-      height ~ 279 px
- 
-  @on mobile
-    header:
-      height 350 to 400 px
- 
-  header.title:
-    centered horizontally inside header
- 
-  header.subtitle:
-    centered horizontally inside header
-    below header.title
-```
-See a Galen specification from the example application [here](https://github.com/ZEISS/angular-styleguide/blob/main/layout-tests/specs/product-master.gspec).
-
-Additionally, it is also possible to connect Galen with Browserstack to perform cross-platform and cross browser tests. Related configurations can be done within Galens [DSL](http://galenframework.com/docs/reference-galen-spec-language-guide/) like in the following example:
-
-**Example of a Galen test**
-```Java
-@@ set
-  url                 http://bs-local.com:4200
-  browserstack_hub    http://${browserstack.username}:${browserstack.key}@hub-cloud.browserstack.com/wd/hub
-  desktop_size        1280x720
- 
-@@ parameterized
-    | deviceName             | tags      | capabilities |
-    | Google Pixel 3         | mobile    | --dc.device "Google Pixel 3" --dc.os_version "9.0" --dc.real_mobile true |
-    | OS X Mojave Chrome 76  | desktop   | --size ${desktop_size} --browser chrome --dc.browser_version 76 --dc.os "OS X" --dc.os_version Mojave |
-    | Win 10 Edge 18         | desktop   | --size ${desktop_size} --browser edge --dc.browser_version "18.0" --dc.os Windows --dc.os_version 10 |
-Product page on Browserstack - ${deviceName}
-  selenium grid ${browserstack_hub} --page ${url} --dc.project "angular-styleguide" --dc.browserstack.local true ${capabilities}
-    check layout-tests/specs/product-master.gspec --include ${tags}
-```
-You can view the Galen test file in the example application [repo](https://github.com/ZEISS/angular-styleguide/blob/main/layout-tests/tests/app-browserstack.test).
-
 ### Mock Servers
 
 In the layer of UI Integration tests it is necessary to mock some dependencies, such as the own backend or other external services.
