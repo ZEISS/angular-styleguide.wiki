@@ -86,7 +86,7 @@ If your template is being updated reactively in your code, it would make sense t
 - [Signals](https://angular.io/guide/signals)
 
 
-## Lazy loading vs Default loading
+## Lazy loading vs. Default loading
 
 ### Default loading
 
