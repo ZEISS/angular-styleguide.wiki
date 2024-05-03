@@ -28,6 +28,8 @@ The following subjects are NOT goals of this styleguide:
 
 [[NgRx]]
 
+[[Best Practices]]
+
 [[Testing]]
 
 [[IDE Integration]]
