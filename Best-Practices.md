@@ -27,7 +27,7 @@ This includes components that:
 - Only receive data from their parent components
 - Do not perform any calculations or transformations on their data
 
-The "Default" change detection is recommended in every other cases.
+The "Default" change detection is suitable in simple applications where update performance does not matter that much. More complex applications should favor the OnPush strategy, as mixing of strategies will add additional complexity and error sources.
 
 ### Code example
 
@@ -69,7 +69,7 @@ For this reason, you’ll usually see observables in services within your Angula
 
 ### When to use Signals?
 
-Signals, on the other hand, are used within the UI layer of your application, async pipes in templates are then not needed anymore. Signal can be updated via the set method, or make a change to an existing value via update.
+Signals can be used in any part of the application for simplifying the handling of objects to be observed. E.g. they can be used in the UI layer, async pipes in templates are then not needed anymore. Signal can be updated via the set method, or make a change to an existing value via update.
 
 Since you’re setting or updating the signal each time, there isn’t really a built-in error state, like with an observable. However, you can define your own error state and update a signal accordingly.
 
