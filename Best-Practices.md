@@ -59,7 +59,7 @@ Observables are a powerful feature used extensively in reactive programming to h
 
 ### When to use Observables?
 
-The Styleguide example shows that using an observable requires to manually subscribe to it, handle the output, and unsubscribe when done.
+The Styleguide example shows that using an observable requires to manually subscribe to it, handle the output, and unsubscribe when done. The usage of observables can be simplified by using async pipes (|), if side-effect are not needed during subscription.
 
 Subscribing to an observable is like listening to new events that filter down to the consumer. There can be new events, but there could also be an error, or an indication to say that the observable has finished.
 
@@ -69,7 +69,7 @@ For this reason, you’ll usually see observables in services within your Angula
 
 ### When to use Signals?
 
-Signals, on the other hand, are used within the UI layer of your application. Signal can be updated via the set method, or make a change to an existing value via update.
+Signals, on the other hand, are used within the UI layer of your application, async pipes in templates are then not needed anymore. Signal can be updated via the set method, or make a change to an existing value via update.
 
 Since you’re setting or updating the signal each time, there isn’t really a built-in error state, like with an observable. However, you can define your own error state and update a signal accordingly.
 
